@@ -21,14 +21,14 @@ This repository provides the PeriClock Python package, usage examples, and resea
 
 | Model | Inputs / estimator | Training data | Intended use |
 | --- | --- | --- | --- |
-| **PeriClock** | Subtype expression and proportions / Elastic Net | Integration + AIDA + CIMA; final fit on 1,133 donors | Main donor-level immune-age model |
-| **PeriClock-200s** | Subtype expression and proportions / Elastic Net | Integration cohort | Initial-cohort development model |
-| **PeriClock-700s** | Subtype expression and proportions / Elastic Net | Integration + AIDA | Expanded-cohort development model |
-| **PeriClock-1000s** | Subtype expression and proportions / Elastic Net | Integration + AIDA + CIMA | Full-cohort development model |
+| **PeriClock** | Subtype expression and proportions / Elastic Net | Reference + AIDA + CIMA; final fit on 1,133 donors | Main donor-level immune-age model |
+| **PeriClock-200s** | Subtype expression and proportions / Elastic Net | Reference cohort | Initial-cohort development model |
+| **PeriClock-700s** | Subtype expression and proportions / Elastic Net | Reference + AIDA | Expanded-cohort development model |
+| **PeriClock-1000s** | Subtype expression and proportions / Elastic Net | Reference + AIDA + CIMA | Full-cohort development model |
 | **PeriClock-bulk** | Donor mean expression of 131 PeriClock genes / Elastic Net | Donor-level aggregates from the combined modeling cohort | Expression-only comparison without subtype resolution |
-| **PeriClock-proportion** | 48 subtype proportions / Extra Trees | Healthy Integration modeling data | Composition-only comparison |
+| **PeriClock-proportion** | 48 subtype proportions / Extra Trees | Healthy Reference modeling data | Composition-only comparison |
 
-**Recommended model**. We recommend **PeriClock** as the primary model for peripheral immune age estimation. It is the final model developed using the combined healthy PBMC cohorts (Integration, AIDA and CIMA). The PeriClock-200s, PeriClock-700s and PeriClock-1000s models are provided to illustrate model development across progressively expanded cohorts, while PeriClock-bulk and PeriClock-proportion serve as alternative models for specific analyses and comparisons.
+**Recommended model**. We recommend **PeriClock** as the primary model for peripheral immune age estimation. It is the final model developed using the combined healthy PBMC cohorts (Reference, AIDA and CIMA). The PeriClock-200s, PeriClock-700s and PeriClock-1000s models are provided to illustrate model development across progressively expanded cohorts, while PeriClock-bulk and PeriClock-proportion serve as alternative models for specific analyses and comparisons.
 
 See [model details](docs/models.md) for feature definitions, saved transformations
 and prediction outputs.
